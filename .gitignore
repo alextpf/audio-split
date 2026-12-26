@@ -1,0 +1,14 @@
+# Recordings and split output
+*.mp3
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.m4a
+*.flac
+*_split/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
